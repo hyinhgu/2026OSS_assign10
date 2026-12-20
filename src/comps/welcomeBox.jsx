@@ -64,10 +64,10 @@ const WelcomeBox = ({ changeData }) => {
                             </button>
                             <button 
                                 className="btn rounded-5" 
-                                style={{ backgroundColor: '#4a4a4a', color: '#ffffff', padding: '10px', borderRadius: '5px' }}
-                                onClick={() => handleQuickSearch('오사카')}
+                                style={{ backgroundColor: '#FFA500', color: '#ffffff', padding: '10px', borderRadius: '5px' }}
+                                onClick={() => handleQuickSearch('카트만두')}
                             >
-                                오사카 <BsAirplaneFill />
+                                카트만두 <BsAirplaneFill />
                             </button>
                             <button 
                                 className="btn rounded-5" 
