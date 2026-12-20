@@ -54,6 +54,8 @@ const url = `https://api.openweathermap.org/geo/1.0/direct?q=${city}&limit=${lim
 
 ### Customizing
 
+셋 다 welcomeBox.jsx 안에서 변경했습니다.
+
 Text - 2번 버튼을 '카트만두'로 수정
 
 Style - 2번 버튼을 #FFA500 으로 수정
